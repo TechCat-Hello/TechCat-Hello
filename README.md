@@ -13,13 +13,13 @@ Python / Django で Web アプリケーションを開発しています。
 
 ## 制作した Web アプリケーション
 
-| アプリ | 概要 | 主な技術 | リンク |
+| アプリ | 概要 | 主な技術 | Link |
 |---|---|---|---|
-| **TaskSync** | 複数ユーザーの操作を WebSocket で即時同期するチーム向けタスク管理アプリ。AWS 上で運用 | Django REST Framework<br>Django Channels<br>React / AWS / Docker | [デモ](https://task-sync.com)<br>[コード](https://github.com/TechCat-Hello/realtime-task-app) |
-| **Inventory<br>Manager** | 備品の貸出・返却と履歴を管理する業務支援アプリ。1個ずつの部分返却に対応 | Django / PostgreSQL<br>Chart.js / WeasyPrint<br>Docker | [デモ](https://inventory-app-x0qh.onrender.com)<br>[コード](https://github.com/TechCat-Hello/inventory-app) |
-| **quake_viz** | USGS の API から取得した地震データを、都道府県・年・マグニチュードで絞り込んで地図に表示 | Django / PostgreSQL<br>Leaflet.js | [デモ](https://quake-viz.onrender.com/login/)<br>[コード](https://github.com/TechCat-Hello/quake_viz) |
-| **co2_viz** | World Bank の公開データから国別の CO₂ 排出量を可視化 | Django / pandas<br>matplotlib / PostgreSQL | [デモ](https://co2-viz-b6d8014c247d.herokuapp.com)<br>[コード](https://github.com/TechCat-Hello/co2_viz) |
-| **ポート<br>フォリオ<br>サイト** | 上記4本をまとめた紹介サイト | Django / Bootstrap<br>WhiteNoise | [デモ](https://portfolio-site-ebvx.onrender.com)<br>[コード](https://github.com/TechCat-Hello/portfolio-site) |
+| **TaskSync** | 複数ユーザーの操作を WebSocket で即時同期するチーム向けタスク管理アプリ。AWS 上で運用 | Django REST Framework<br>Django Channels<br>React / AWS / Docker | [Demo](https://task-sync.com)<br>[Code](https://github.com/TechCat-Hello/realtime-task-app) |
+| **Inventory<br>Manager** | 備品の貸出・返却と履歴を管理する業務支援アプリ。1個ずつの部分返却に対応 | Django / PostgreSQL<br>Chart.js / WeasyPrint<br>Docker | [Demo](https://inventory-app-x0qh.onrender.com)<br>[Code](https://github.com/TechCat-Hello/inventory-app) |
+| **quake_viz** | USGS の API から取得した地震データを、都道府県・年・マグニチュードで絞り込んで地図に表示 | Django / PostgreSQL<br>Leaflet.js | [Demo](https://quake-viz.onrender.com/login/)<br>[Code](https://github.com/TechCat-Hello/quake_viz) |
+| **co2_viz** | World Bank の公開データから国別の CO₂ 排出量を可視化 | Django / pandas<br>matplotlib / PostgreSQL | [Demo](https://co2-viz-b6d8014c247d.herokuapp.com)<br>[Code](https://github.com/TechCat-Hello/co2_viz) |
+| **ポート<br>フォリオ<br>サイト** | 上記4本をまとめた紹介サイト | Django / Bootstrap<br>WhiteNoise | [Demo](https://portfolio-site-ebvx.onrender.com)<br>[Code](https://github.com/TechCat-Hello/portfolio-site) |
 
 AWS の詳細な構成（CloudFront・S3・ALB・EC2・RDS）をはじめ、各アプリの技術の全体像は、それぞれのリポジトリの README に記載しています。
 デモ用のログイン情報も各リポジトリの README にあります。
