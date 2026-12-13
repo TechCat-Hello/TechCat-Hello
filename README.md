@@ -20,7 +20,6 @@ Python / Django で Web アプリケーションを開発しています。
 | **quake_viz** | USGS の API から取得した地震データを、都道府県・年・マグニチュードで絞り込んで地図に表示 | Django / PostgreSQL / Leaflet.js | [デモ](https://quake-viz.onrender.com/login/) ・ [コード](https://github.com/TechCat-Hello/quake_viz) |
 | **co2_viz** | World Bank の公開データから国別の CO₂ 排出量を可視化 | Django / pandas / matplotlib / PostgreSQL | [デモ](https://co2-viz-b6d8014c247d.herokuapp.com) ・ [コード](https://github.com/TechCat-Hello/co2_viz) |
 | **ポートフォリオサイト** | 上記4本をまとめた紹介サイト | Django / Bootstrap / WhiteNoise | [デモ](https://portfolio-site-ebvx.onrender.com) ・ [コード](https://github.com/TechCat-Hello/portfolio-site) |
-| **python-selenium-portfolio** | Selenium によるテスト自動化の実装例。CSV / Excel / JSON のデータ駆動テストと HTML レポート出力 | Python / Selenium / pytest | [コード](https://github.com/TechCat-Hello/python-selenium-portfolio) |
 
 デモ用のログイン情報は、各リポジトリの README に記載しています。
 
