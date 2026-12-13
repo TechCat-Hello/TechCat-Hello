@@ -13,13 +13,45 @@ Python / Django で Web アプリケーションを開発しています。
 
 ## 制作した Web アプリケーション
 
-| アプリ | 概要 | 主な技術 | リンク |
-|---|---|---|---|
-| **TaskSync** | 複数ユーザーの操作を WebSocket で即時同期するチーム向けタスク管理アプリ。AWS 上で運用 | Django REST Framework / Django Channels / React / PostgreSQL / AWS (CloudFront・S3・ALB・EC2・RDS) / Docker | [デモ](https://task-sync.com) ・ [コード](https://github.com/TechCat-Hello/realtime-task-app) |
-| **Inventory Manager** | 備品の貸出・返却と履歴を管理する業務支援アプリ。1個ずつの部分返却に対応 | Django / PostgreSQL / Chart.js / WeasyPrint / Docker | [デモ](https://inventory-app-x0qh.onrender.com) ・ [コード](https://github.com/TechCat-Hello/inventory-app) |
-| **quake_viz** | USGS の API から取得した地震データを、都道府県・年・マグニチュードで絞り込んで地図に表示 | Django / PostgreSQL / Leaflet.js | [デモ](https://quake-viz.onrender.com/login/) ・ [コード](https://github.com/TechCat-Hello/quake_viz) |
-| **co2_viz** | World Bank の公開データから国別の CO₂ 排出量を可視化 | Django / pandas / matplotlib / PostgreSQL | [デモ](https://co2-viz-b6d8014c247d.herokuapp.com) ・ [コード](https://github.com/TechCat-Hello/co2_viz) |
-| **ポートフォリオサイト** | 上記4本をまとめた紹介サイト | Django / Bootstrap / WhiteNoise | [デモ](https://portfolio-site-ebvx.onrender.com) ・ [コード](https://github.com/TechCat-Hello/portfolio-site) |
+### TaskSync — チーム向けタスク管理アプリ
+
+複数ユーザーの操作を WebSocket で即時同期します。旧構成（Render + Supabase）から AWS へ移行し、現在も運用中です。
+
+**技術**: Django REST Framework / Django Channels / React / PostgreSQL / AWS（CloudFront・S3・ALB・EC2・RDS） / Docker
+
+**リンク**: [デモ](https://task-sync.com) ／ [コード](https://github.com/TechCat-Hello/realtime-task-app)
+
+### Inventory Manager — 備品管理アプリ
+
+備品の貸出・返却と履歴を管理します。1個ずつの部分返却に対応し、在庫数は貸出・返却のイベントから計算しています。
+
+**技術**: Django / PostgreSQL / Chart.js / WeasyPrint / Docker
+
+**リンク**: [デモ](https://inventory-app-x0qh.onrender.com) ／ [コード](https://github.com/TechCat-Hello/inventory-app)
+
+### quake_viz — 地震可視化アプリ
+
+USGS の API から取得した地震データを、都道府県・年・マグニチュードで絞り込んで地図に表示します。
+
+**技術**: Django / PostgreSQL / Leaflet.js
+
+**リンク**: [デモ](https://quake-viz.onrender.com/login/) ／ [コード](https://github.com/TechCat-Hello/quake_viz)
+
+### co2_viz — CO₂排出量可視化アプリ
+
+World Bank の公開データから、国別の CO₂ 排出量を表とグラフで可視化します。
+
+**技術**: Django / pandas / matplotlib / PostgreSQL
+
+**リンク**: [デモ](https://co2-viz-b6d8014c247d.herokuapp.com) ／ [コード](https://github.com/TechCat-Hello/co2_viz)
+
+### ポートフォリオサイト
+
+上記4本をまとめた紹介サイトです。
+
+**技術**: Django / Bootstrap / WhiteNoise
+
+**リンク**: [デモ](https://portfolio-site-ebvx.onrender.com) ／ [コード](https://github.com/TechCat-Hello/portfolio-site)
 
 デモ用のログイン情報は、各リポジトリの README に記載しています。
 
